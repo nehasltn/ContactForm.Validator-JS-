@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm" novalidate>
+      <div class="input-box">
+        <input type="text" id="name" required>
+        <label for="name">Full Name</label>
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="input-box">
+        <input type="email" id="email" required>
+        <label for="email">Email Address</label>
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="input-box">
+        <textarea id="message" rows="4" required></textarea>
+        <label for="message">Your Message</label>
+        <small class="error" id="messageError"></small>
+      </div>
+
+      <button type="submit">Send Message</button>
+      <p id="successMessage" class="success"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
